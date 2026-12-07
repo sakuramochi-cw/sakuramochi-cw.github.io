@@ -93,6 +93,21 @@ main { flex: 1; }
 .about-rules li { padding-left: 5px; margin-bottom: 18px; }
 .about-rules li:last-child { margin-bottom: 0; }
 .about-rules li::marker { color: var(--pink); }
+.site-link-details {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  gap: 4px 14px;
+  margin: 0;
+  color: var(--subtle);
+  font-size: 14px;
+  line-height: 1.55;
+}
+.site-link-details dt { color: var(--pink-deep); font-size: 12px; font-weight: 600; }
+.site-link-details dd { margin: 0; overflow-wrap: anywhere; }
+.site-link-details a { color: var(--pink-deep); text-underline-offset: 3px; }
+.site-link-banner-label { align-self: center; }
+.site-link-banner { display: block; max-width: 100%; height: auto; }
 .contact-list { margin: 19px 0 0; font-size: 14px; }
 .contact-list > div {
   display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 16px;
